@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #0b0d17;
+  --color-brand-card: rgba(20, 24, 44, 0.4);
+  --color-brand-border: rgba(0, 240, 255, 0.2);
+  --color-brand-neon: #00f0ff;
+  --color-brand-neon-hover: #00c3d9;
+  --color-brand-neon-pink: #ff007f;
+  --color-brand-neon-green: #00ff66;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  background-image: radial-gradient(circle at 15% 50%, rgba(0, 240, 255, 0.1), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(255, 0, 127, 0.1), transparent 25%);
+  color: #fff;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
